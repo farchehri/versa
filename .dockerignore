@@ -1,0 +1,24 @@
+# ignore python cache
+__pycache__/
+*.pyc
+
+# ignore virtualenv
+.venv/
+env/
+venv/
+
+# ignore node stuff
+node_modules/
+
+# ignore data files
+*.csv
+*.joblib
+
+
+# ignore git
+.git
+.gitignore
+
+# ignore OS files
+.DS_Store
+Thumbs.db
